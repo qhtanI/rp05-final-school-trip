@@ -12,6 +12,14 @@ This product helps students book a seat on the school trip bus, puts them on a w
 
 3. Ask your parent to give consent within 48 hours, or the booking is cancelled.
 
-How to add a change:
+## How to add a change
 
-Team:
+1. Open an issue for the change, then create your own branch from it, for example tests-mubarak.
+
+2. Commit your change to your branch with a clear message, then open a pull request and fill in the template.
+
+3. Ask a teammate to review and approve the pull request, then merge it into main. Never merge your own pull request without a review.
+
+## Team
+
+Mubarak Al-Qahtani: Product Owner, Software Developer, QA Tester and QA Engineer (individual project).
